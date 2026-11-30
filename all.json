@@ -129899,6 +129899,71 @@
                 ],
                 "description": "Standalone PLS licensing, provisioning, and vendor autoload hygiene for Newfold solution plugins without the brand plugin."
             },
+            "2.0.0": {
+                "name": "newfold-labs/wp-module-solution-licensing",
+                "version": "2.0.0",
+                "version_normalized": "2.0.0.0",
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/newfold-labs/wp-module-solution-licensing.git",
+                    "reference": "292c3bf16720ca334e6009780c2909e5f9a6996c"
+                },
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/newfold-labs/wp-module-solution-licensing/zipball/292c3bf16720ca334e6009780c2909e5f9a6996c",
+                    "reference": "292c3bf16720ca334e6009780c2909e5f9a6996c",
+                    "shasum": ""
+                },
+                "require": {
+                    "newfold-labs/wp-module-pls": "^1.1.4",
+                    "php": ">=8.0"
+                },
+                "require-dev": {
+                    "newfold-labs/wp-php-standards": "^2.0",
+                    "phpunit/phpunit": "^9.6",
+                    "yoast/phpunit-polyfills": "^2.0"
+                },
+                "time": "2026-11-30T15:46:43+00:00",
+                "bin": [
+                    "bin/configure-consumer-autoload.php"
+                ],
+                "type": "library",
+                "extra": {
+                    "branch-alias": {
+                        "dev-main": "2.0.x-dev"
+                    }
+                },
+                "autoload": {
+                    "psr-4": {
+                        "NewfoldLabs\\WP\\Module\\SolutionLicensing\\": "includes/"
+                    }
+                },
+                "autoload-dev": {
+                    "psr-4": {
+                        "NewfoldLabs\\WP\\Module\\SolutionLicensing\\Tests\\": "tests/"
+                    }
+                },
+                "scripts": {
+                    "lint": [
+                        "vendor/bin/phpcs . --standard=phpcs.xml -s"
+                    ],
+                    "fix": [
+                        "vendor/bin/phpcbf . --standard=phpcs.xml"
+                    ],
+                    "test": [
+                        "vendor/bin/phpunit"
+                    ]
+                },
+                "license": [
+                    "GPL-3.0-or-later"
+                ],
+                "authors": [
+                    {
+                        "name": "Newfold Labs"
+                    }
+                ],
+                "description": "Standalone PLS licensing and provisioning for Newfold solution plugins when no brand-level licensing owner is active."
+            },
             "dev-fix/standalone-licensing-github-issues-4-10": {
                 "name": "newfold-labs/wp-module-solution-licensing",
                 "version": "dev-fix/standalone-licensing-github-issues-4-10",
