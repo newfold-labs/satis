@@ -3,168 +3,17 @@
         "newfold-labs/wp-module-mcp": [
             {
                 "name": "newfold-labs/wp-module-mcp",
-                "version": "dev-add/docs",
-                "version_normalized": "dev-add/docs",
-                "source": {
-                    "type": "git",
-                    "url": "https://github.com/newfold-labs/wp-module-mcp.git",
-                    "reference": "c38a393d1d694b2754f1f86a6d3e8b777cf73df0"
-                },
-                "dist": {
-                    "type": "zip",
-                    "url": "https://api.github.com/repos/newfold-labs/wp-module-mcp/zipball/c38a393d1d694b2754f1f86a6d3e8b777cf73df0",
-                    "reference": "c38a393d1d694b2754f1f86a6d3e8b777cf73df0",
-                    "shasum": ""
-                },
-                "require": {
-                    "firebase/php-jwt": "^6.10.0",
-                    "wordpress/abilities-api": "^0.4.0",
-                    "wordpress/mcp-adapter": "^0.4.1"
-                },
-                "require-dev": {
-                    "johnpbloch/wordpress": "@stable",
-                    "lucatume/wp-browser": "*",
-                    "newfold-labs/wp-php-standards": "^1.2",
-                    "phpunit/phpcov": "*"
-                },
-                "time": "2026-03-25T18:21:24+00:00",
-                "type": "library",
-                "autoload": {
-                    "psr-4": {
-                        "BLU\\": "includes/"
-                    },
-                    "files": [
-                        "includes/functions.php",
-                        "bootstrap.php"
-                    ]
-                },
-                "scripts": {
-                    "fix": [
-                        "vendor/bin/phpcbf . --standard=phpcs.xml"
-                    ],
-                    "lint": [
-                        "vendor/bin/phpcs . --standard=phpcs.xml -s"
-                    ],
-                    "test": [
-                        "codecept run wpunit"
-                    ],
-                    "test-coverage": [
-                        "codecept run wpunit --coverage wpunit.cov && phpcov merge --php tests/_output/merged.cov --html tests/_output/html tests/_output && echo \"open tests/_output/html/index.html to view the report\""
-                    ]
-                },
-                "license": [
-                    "GPL-2.0-or-later"
-                ],
-                "authors": [
-                    {
-                        "name": "Micah Wood",
-                        "homepage": "https://wpscholar.com"
-                    }
-                ],
-                "description": "WordPress MCP module for Newfold Labs BLU"
-            },
-            {
-                "name": "newfold-labs/wp-module-mcp",
-                "version": "dev-add/scoped-workflow-permissions",
-                "version_normalized": "dev-add/scoped-workflow-permissions",
-                "source": {
-                    "type": "git",
-                    "url": "https://github.com/newfold-labs/wp-module-mcp.git",
-                    "reference": "728e555056131c189d08a4b56045d61fdb57f67b"
-                },
-                "dist": {
-                    "type": "zip",
-                    "url": "https://api.github.com/repos/newfold-labs/wp-module-mcp/zipball/728e555056131c189d08a4b56045d61fdb57f67b",
-                    "reference": "728e555056131c189d08a4b56045d61fdb57f67b",
-                    "shasum": ""
-                },
-                "require": {
-                    "firebase/php-jwt": "^6.10.0",
-                    "wordpress/abilities-api": "^0.4.0",
-                    "wordpress/mcp-adapter": "^0.5.0"
-                },
-                "require-dev": {
-                    "johnpbloch/wordpress": "@stable",
-                    "lucatume/wp-browser": "*",
-                    "newfold-labs/wp-php-standards": "^1.2",
-                    "phpunit/phpcov": "*",
-                    "wp-cli/i18n-command": "^2.7.0"
-                },
-                "time": "2026-05-14T21:59:28+00:00",
-                "type": "library",
-                "autoload": {
-                    "psr-4": {
-                        "BLU\\": "includes/"
-                    },
-                    "files": [
-                        "includes/functions.php",
-                        "bootstrap.php"
-                    ]
-                },
-                "scripts": {
-                    "fix": [
-                        "vendor/bin/phpcbf . --standard=phpcs.xml"
-                    ],
-                    "i18n": [
-                        "@i18n-pot",
-                        "@i18n-po",
-                        "@i18n-php",
-                        "@i18n-json"
-                    ],
-                    "i18n-ci-pre": [
-                        "@i18n-pot",
-                        "@i18n-po"
-                    ],
-                    "i18n-ci-post": [
-                        "@i18n-json",
-                        "@i18n-php"
-                    ],
-                    "i18n-json": [
-                        "rm -f languages/*.json && vendor/bin/wp i18n make-json ./languages --pretty-print"
-                    ],
-                    "i18n-php": [
-                        "vendor/bin/wp i18n make-php ./languages --pretty-print"
-                    ],
-                    "i18n-po": [
-                        "vendor/bin/wp i18n update-po ./languages/wp-module-mcp.pot ./languages"
-                    ],
-                    "i18n-pot": [
-                        "vendor/bin/wp i18n make-pot . ./languages/wp-module-mcp.pot --domain=wp-module-mcp --headers='{\"Report-Msgid-Bugs-To\":\"https://github.com/newfold-labs/wp-module-mcp/issues\",\"POT-Creation-Date\":\"2025-02-13T09:55:55+00:00\"}' --exclude=tests,vendor,wordpress,node_modules"
-                    ],
-                    "lint": [
-                        "vendor/bin/phpcs . --standard=phpcs.xml -s"
-                    ],
-                    "test": [
-                        "codecept run wpunit"
-                    ],
-                    "test-coverage": [
-                        "codecept run wpunit --coverage wpunit.cov && phpcov merge --php tests/_output/merged.cov --html tests/_output/html tests/_output && echo \"open tests/_output/html/index.html to view the report\""
-                    ]
-                },
-                "license": [
-                    "GPL-2.0-or-later"
-                ],
-                "authors": [
-                    {
-                        "name": "Micah Wood",
-                        "homepage": "https://wpscholar.com"
-                    }
-                ],
-                "description": "WordPress MCP module for Newfold Labs BLU"
-            },
-            {
-                "name": "newfold-labs/wp-module-mcp",
                 "version": "dev-auto-translate/main",
                 "version_normalized": "dev-auto-translate/main",
                 "source": {
                     "type": "git",
                     "url": "https://github.com/newfold-labs/wp-module-mcp.git",
-                    "reference": "5e5ff4a352bb5949b42aea535cae79c747457338"
+                    "reference": "5dedff3b4022e3650e471c0e9249968d9b64509e"
                 },
                 "dist": {
                     "type": "zip",
-                    "url": "https://api.github.com/repos/newfold-labs/wp-module-mcp/zipball/5e5ff4a352bb5949b42aea535cae79c747457338",
-                    "reference": "5e5ff4a352bb5949b42aea535cae79c747457338",
+                    "url": "https://api.github.com/repos/newfold-labs/wp-module-mcp/zipball/5dedff3b4022e3650e471c0e9249968d9b64509e",
+                    "reference": "5dedff3b4022e3650e471c0e9249968d9b64509e",
                     "shasum": ""
                 },
                 "require": {
@@ -180,7 +29,7 @@
                     "phpunit/phpcov": "*",
                     "wp-cli/i18n-command": "^2.7.0"
                 },
-                "time": "2026-11-18T16:08:34+00:00",
+                "time": "2026-11-19T15:20:41+00:00",
                 "type": "library",
                 "autoload": {
                     "psr-4": {
@@ -334,204 +183,24 @@
             },
             {
                 "name": "newfold-labs/wp-module-mcp",
-                "version": "dev-dependabot/composer/main/johnpbloch/wordpress-7.1.1",
-                "version_normalized": "dev-dependabot/composer/main/johnpbloch/wordpress-7.1.1",
+                "version": "dev-dependabot/composer/main/wordpress/mcp-adapter-0.7.2",
+                "version_normalized": "dev-dependabot/composer/main/wordpress/mcp-adapter-0.7.2",
                 "source": {
                     "type": "git",
                     "url": "https://github.com/newfold-labs/wp-module-mcp.git",
-                    "reference": "49622e5053394c0f05b54b87d28c3659b0d4ffb2"
+                    "reference": "a47f73cca28f595f78b6e25b2cc9d0fcc62f10e5"
                 },
                 "dist": {
                     "type": "zip",
-                    "url": "https://api.github.com/repos/newfold-labs/wp-module-mcp/zipball/49622e5053394c0f05b54b87d28c3659b0d4ffb2",
-                    "reference": "49622e5053394c0f05b54b87d28c3659b0d4ffb2",
-                    "shasum": ""
-                },
-                "require": {
-                    "firebase/php-jwt": "^6.10.0",
-                    "smalot/pdfparser": "^2.0",
-                    "wordpress/abilities-api": "^0.4.0",
-                    "wordpress/mcp-adapter": "^0.5.0"
-                },
-                "require-dev": {
-                    "johnpbloch/wordpress": "@stable",
-                    "lucatume/wp-browser": "*",
-                    "newfold-labs/wp-php-standards": "^2.0",
-                    "phpunit/phpcov": "*",
-                    "wp-cli/i18n-command": "^2.7.0"
-                },
-                "time": "2026-09-25T14:43:08+00:00",
-                "type": "library",
-                "autoload": {
-                    "psr-4": {
-                        "BLU\\": "includes/"
-                    },
-                    "files": [
-                        "includes/functions.php",
-                        "bootstrap.php"
-                    ]
-                },
-                "scripts": {
-                    "fix": [
-                        "vendor/bin/phpcbf . --standard=phpcs.xml"
-                    ],
-                    "i18n": [
-                        "@i18n-pot",
-                        "@i18n-po",
-                        "@i18n-php",
-                        "@i18n-json"
-                    ],
-                    "i18n-ci-pre": [
-                        "@i18n-pot",
-                        "@i18n-po"
-                    ],
-                    "i18n-ci-post": [
-                        "@i18n-json",
-                        "@i18n-php"
-                    ],
-                    "i18n-json": [
-                        "rm -f languages/*.json && vendor/bin/wp i18n make-json ./languages --pretty-print"
-                    ],
-                    "i18n-php": [
-                        "vendor/bin/wp i18n make-php ./languages --pretty-print"
-                    ],
-                    "i18n-po": [
-                        "vendor/bin/wp i18n update-po ./languages/wp-module-mcp.pot ./languages"
-                    ],
-                    "i18n-pot": [
-                        "vendor/bin/wp i18n make-pot . ./languages/wp-module-mcp.pot --domain=wp-module-mcp --headers='{\"Report-Msgid-Bugs-To\":\"https://github.com/newfold-labs/wp-module-mcp/issues\",\"POT-Creation-Date\":\"2025-02-13T09:55:55+00:00\"}' --exclude=tests,vendor,wordpress,node_modules"
-                    ],
-                    "lint": [
-                        "vendor/bin/phpcs . --standard=phpcs.xml -s"
-                    ],
-                    "test": [
-                        "codecept run wpunit"
-                    ],
-                    "test-coverage": [
-                        "codecept run wpunit --coverage wpunit.cov && phpcov merge --php tests/_output/merged.cov --html tests/_output/html tests/_output && echo \"open tests/_output/html/index.html to view the report\""
-                    ]
-                },
-                "license": [
-                    "GPL-2.0-or-later"
-                ],
-                "authors": [
-                    {
-                        "name": "Micah Wood",
-                        "homepage": "https://wpscholar.com"
-                    }
-                ],
-                "description": "WordPress MCP module for Newfold Labs BLU"
-            },
-            {
-                "name": "newfold-labs/wp-module-mcp",
-                "version": "dev-dependabot/composer/main/wordpress/mcp-adapter-0.6.1",
-                "version_normalized": "dev-dependabot/composer/main/wordpress/mcp-adapter-0.6.1",
-                "source": {
-                    "type": "git",
-                    "url": "https://github.com/newfold-labs/wp-module-mcp.git",
-                    "reference": "bbd18550dca347cd36a31055aaf9f80fe88103a5"
-                },
-                "dist": {
-                    "type": "zip",
-                    "url": "https://api.github.com/repos/newfold-labs/wp-module-mcp/zipball/bbd18550dca347cd36a31055aaf9f80fe88103a5",
-                    "reference": "bbd18550dca347cd36a31055aaf9f80fe88103a5",
-                    "shasum": ""
-                },
-                "require": {
-                    "firebase/php-jwt": "^6.10.0",
-                    "smalot/pdfparser": "^2.0",
-                    "wordpress/abilities-api": "^0.4.0",
-                    "wordpress/mcp-adapter": "^0.6.1"
-                },
-                "require-dev": {
-                    "johnpbloch/wordpress": "@stable",
-                    "lucatume/wp-browser": "*",
-                    "newfold-labs/wp-php-standards": "^2.0",
-                    "phpunit/phpcov": "*",
-                    "wp-cli/i18n-command": "^2.7.0"
-                },
-                "time": "2026-09-01T16:20:08+00:00",
-                "type": "library",
-                "autoload": {
-                    "psr-4": {
-                        "BLU\\": "includes/"
-                    },
-                    "files": [
-                        "includes/functions.php",
-                        "bootstrap.php"
-                    ]
-                },
-                "scripts": {
-                    "fix": [
-                        "vendor/bin/phpcbf . --standard=phpcs.xml"
-                    ],
-                    "i18n": [
-                        "@i18n-pot",
-                        "@i18n-po",
-                        "@i18n-php",
-                        "@i18n-json"
-                    ],
-                    "i18n-ci-pre": [
-                        "@i18n-pot",
-                        "@i18n-po"
-                    ],
-                    "i18n-ci-post": [
-                        "@i18n-json",
-                        "@i18n-php"
-                    ],
-                    "i18n-json": [
-                        "rm -f languages/*.json && vendor/bin/wp i18n make-json ./languages --pretty-print"
-                    ],
-                    "i18n-php": [
-                        "vendor/bin/wp i18n make-php ./languages --pretty-print"
-                    ],
-                    "i18n-po": [
-                        "vendor/bin/wp i18n update-po ./languages/wp-module-mcp.pot ./languages"
-                    ],
-                    "i18n-pot": [
-                        "vendor/bin/wp i18n make-pot . ./languages/wp-module-mcp.pot --domain=wp-module-mcp --headers='{\"Report-Msgid-Bugs-To\":\"https://github.com/newfold-labs/wp-module-mcp/issues\",\"POT-Creation-Date\":\"2025-02-13T09:55:55+00:00\"}' --exclude=tests,vendor,wordpress,node_modules"
-                    ],
-                    "lint": [
-                        "vendor/bin/phpcs . --standard=phpcs.xml -s"
-                    ],
-                    "test": [
-                        "codecept run wpunit"
-                    ],
-                    "test-coverage": [
-                        "codecept run wpunit --coverage wpunit.cov && phpcov merge --php tests/_output/merged.cov --html tests/_output/html tests/_output && echo \"open tests/_output/html/index.html to view the report\""
-                    ]
-                },
-                "license": [
-                    "GPL-2.0-or-later"
-                ],
-                "authors": [
-                    {
-                        "name": "Micah Wood",
-                        "homepage": "https://wpscholar.com"
-                    }
-                ],
-                "description": "WordPress MCP module for Newfold Labs BLU"
-            },
-            {
-                "name": "newfold-labs/wp-module-mcp",
-                "version": "dev-dependabot/github_actions/main/actions/upload-artifact-7",
-                "version_normalized": "dev-dependabot/github_actions/main/actions/upload-artifact-7",
-                "source": {
-                    "type": "git",
-                    "url": "https://github.com/newfold-labs/wp-module-mcp.git",
-                    "reference": "5ae42dbe2467b24c5d8c37ff0b757df75066988a"
-                },
-                "dist": {
-                    "type": "zip",
-                    "url": "https://api.github.com/repos/newfold-labs/wp-module-mcp/zipball/5ae42dbe2467b24c5d8c37ff0b757df75066988a",
-                    "reference": "5ae42dbe2467b24c5d8c37ff0b757df75066988a",
+                    "url": "https://api.github.com/repos/newfold-labs/wp-module-mcp/zipball/a47f73cca28f595f78b6e25b2cc9d0fcc62f10e5",
+                    "reference": "a47f73cca28f595f78b6e25b2cc9d0fcc62f10e5",
                     "shasum": ""
                 },
                 "require": {
                     "firebase/php-jwt": "^6.10.0",
                     "smalot/pdfparser": "^2.13",
                     "wordpress/abilities-api": "^0.4.0",
-                    "wordpress/mcp-adapter": "^0.7.1"
+                    "wordpress/mcp-adapter": "^0.7.2"
                 },
                 "require-dev": {
                     "johnpbloch/wordpress": "@stable",
@@ -540,97 +209,7 @@
                     "phpunit/phpcov": "*",
                     "wp-cli/i18n-command": "^2.7.0"
                 },
-                "time": "2026-10-23T14:43:07+00:00",
-                "type": "library",
-                "autoload": {
-                    "psr-4": {
-                        "BLU\\": "includes/"
-                    },
-                    "files": [
-                        "includes/functions.php",
-                        "bootstrap.php"
-                    ]
-                },
-                "scripts": {
-                    "fix": [
-                        "vendor/bin/phpcbf . --standard=phpcs.xml"
-                    ],
-                    "i18n": [
-                        "@i18n-pot",
-                        "@i18n-po",
-                        "@i18n-php",
-                        "@i18n-json"
-                    ],
-                    "i18n-ci-pre": [
-                        "@i18n-pot",
-                        "@i18n-po"
-                    ],
-                    "i18n-ci-post": [
-                        "@i18n-json",
-                        "@i18n-php"
-                    ],
-                    "i18n-json": [
-                        "rm -f languages/*.json && vendor/bin/wp i18n make-json ./languages --pretty-print"
-                    ],
-                    "i18n-php": [
-                        "vendor/bin/wp i18n make-php ./languages --pretty-print"
-                    ],
-                    "i18n-po": [
-                        "vendor/bin/wp i18n update-po ./languages/wp-module-mcp.pot ./languages"
-                    ],
-                    "i18n-pot": [
-                        "vendor/bin/wp i18n make-pot . ./languages/wp-module-mcp.pot --domain=wp-module-mcp --headers='{\"Report-Msgid-Bugs-To\":\"https://github.com/newfold-labs/wp-module-mcp/issues\",\"POT-Creation-Date\":\"2025-02-13T09:55:55+00:00\"}' --exclude=tests,vendor,wordpress,node_modules"
-                    ],
-                    "lint": [
-                        "vendor/bin/phpcs . --standard=phpcs.xml -s"
-                    ],
-                    "test": [
-                        "codecept run wpunit"
-                    ],
-                    "test-coverage": [
-                        "codecept run wpunit --coverage wpunit.cov && phpcov merge --php tests/_output/merged.cov --html tests/_output/html tests/_output && echo \"open tests/_output/html/index.html to view the report\""
-                    ]
-                },
-                "license": [
-                    "GPL-2.0-or-later"
-                ],
-                "authors": [
-                    {
-                        "name": "Micah Wood",
-                        "homepage": "https://wpscholar.com"
-                    }
-                ],
-                "description": "WordPress MCP module for Newfold Labs BLU"
-            },
-            {
-                "name": "newfold-labs/wp-module-mcp",
-                "version": "dev-dependabot/npm_and_yarn/main/wordpress/env-12.0.0",
-                "version_normalized": "dev-dependabot/npm_and_yarn/main/wordpress/env-12.0.0",
-                "source": {
-                    "type": "git",
-                    "url": "https://github.com/newfold-labs/wp-module-mcp.git",
-                    "reference": "5bdcecc34c1253f16e4d7199d3f2697e7afb8603"
-                },
-                "dist": {
-                    "type": "zip",
-                    "url": "https://api.github.com/repos/newfold-labs/wp-module-mcp/zipball/5bdcecc34c1253f16e4d7199d3f2697e7afb8603",
-                    "reference": "5bdcecc34c1253f16e4d7199d3f2697e7afb8603",
-                    "shasum": ""
-                },
-                "require": {
-                    "firebase/php-jwt": "^6.10.0",
-                    "smalot/pdfparser": "^2.13",
-                    "wordpress/abilities-api": "^0.4.0",
-                    "wordpress/mcp-adapter": "^0.7.1"
-                },
-                "require-dev": {
-                    "johnpbloch/wordpress": "@stable",
-                    "lucatume/wp-browser": "*",
-                    "newfold-labs/wp-php-standards": "^2.0",
-                    "phpunit/phpcov": "*",
-                    "wp-cli/i18n-command": "^2.7.0"
-                },
-                "time": "2026-10-23T14:43:48+00:00",
+                "time": "2026-11-27T14:43:22+00:00",
                 "type": "library",
                 "autoload": {
                     "psr-4": {
@@ -1465,24 +1044,24 @@
             },
             {
                 "name": "newfold-labs/wp-module-mcp",
-                "version": "dev-fix/PRESS0-4903",
-                "version_normalized": "dev-fix/PRESS0-4903",
+                "version": "dev-fix/mcp-iserror-eval-failures",
+                "version_normalized": "dev-fix/mcp-iserror-eval-failures",
                 "source": {
                     "type": "git",
                     "url": "https://github.com/newfold-labs/wp-module-mcp.git",
-                    "reference": "2f277206b3bd555724d5e0e67a55f0f519ae5dfc"
+                    "reference": "b256c21988b3089b82feb2c58eabc000298203bc"
                 },
                 "dist": {
                     "type": "zip",
-                    "url": "https://api.github.com/repos/newfold-labs/wp-module-mcp/zipball/2f277206b3bd555724d5e0e67a55f0f519ae5dfc",
-                    "reference": "2f277206b3bd555724d5e0e67a55f0f519ae5dfc",
+                    "url": "https://api.github.com/repos/newfold-labs/wp-module-mcp/zipball/b256c21988b3089b82feb2c58eabc000298203bc",
+                    "reference": "b256c21988b3089b82feb2c58eabc000298203bc",
                     "shasum": ""
                 },
                 "require": {
                     "firebase/php-jwt": "^6.10.0",
-                    "smalot/pdfparser": "^2.0",
+                    "smalot/pdfparser": "^2.13",
                     "wordpress/abilities-api": "^0.4.0",
-                    "wordpress/mcp-adapter": "^0.5.0"
+                    "wordpress/mcp-adapter": "^0.7.1"
                 },
                 "require-dev": {
                     "johnpbloch/wordpress": "@stable",
@@ -1491,276 +1070,7 @@
                     "phpunit/phpcov": "*",
                     "wp-cli/i18n-command": "^2.7.0"
                 },
-                "time": "2026-09-22T10:37:48+00:00",
-                "type": "library",
-                "autoload": {
-                    "psr-4": {
-                        "BLU\\": "includes/"
-                    },
-                    "files": [
-                        "includes/functions.php",
-                        "bootstrap.php"
-                    ]
-                },
-                "scripts": {
-                    "fix": [
-                        "vendor/bin/phpcbf . --standard=phpcs.xml"
-                    ],
-                    "i18n": [
-                        "@i18n-pot",
-                        "@i18n-po",
-                        "@i18n-php",
-                        "@i18n-json"
-                    ],
-                    "i18n-ci-pre": [
-                        "@i18n-pot",
-                        "@i18n-po"
-                    ],
-                    "i18n-ci-post": [
-                        "@i18n-json",
-                        "@i18n-php"
-                    ],
-                    "i18n-json": [
-                        "rm -f languages/*.json && vendor/bin/wp i18n make-json ./languages --pretty-print"
-                    ],
-                    "i18n-php": [
-                        "vendor/bin/wp i18n make-php ./languages --pretty-print"
-                    ],
-                    "i18n-po": [
-                        "vendor/bin/wp i18n update-po ./languages/wp-module-mcp.pot ./languages"
-                    ],
-                    "i18n-pot": [
-                        "vendor/bin/wp i18n make-pot . ./languages/wp-module-mcp.pot --domain=wp-module-mcp --headers='{\"Report-Msgid-Bugs-To\":\"https://github.com/newfold-labs/wp-module-mcp/issues\",\"POT-Creation-Date\":\"2025-02-13T09:55:55+00:00\"}' --exclude=tests,vendor,wordpress,node_modules"
-                    ],
-                    "lint": [
-                        "vendor/bin/phpcs . --standard=phpcs.xml -s"
-                    ],
-                    "test": [
-                        "codecept run wpunit"
-                    ],
-                    "test-coverage": [
-                        "codecept run wpunit --coverage wpunit.cov && phpcov merge --php tests/_output/merged.cov --html tests/_output/html tests/_output && echo \"open tests/_output/html/index.html to view the report\""
-                    ]
-                },
-                "license": [
-                    "GPL-2.0-or-later"
-                ],
-                "authors": [
-                    {
-                        "name": "Micah Wood",
-                        "homepage": "https://wpscholar.com"
-                    }
-                ],
-                "description": "WordPress MCP module for Newfold Labs BLU"
-            },
-            {
-                "name": "newfold-labs/wp-module-mcp",
-                "version": "dev-fix/PRESS0-5133",
-                "version_normalized": "dev-fix/PRESS0-5133",
-                "source": {
-                    "type": "git",
-                    "url": "https://github.com/newfold-labs/wp-module-mcp.git",
-                    "reference": "0ccbbe4175326c84558f0d20b7d2274119bc4e7a"
-                },
-                "dist": {
-                    "type": "zip",
-                    "url": "https://api.github.com/repos/newfold-labs/wp-module-mcp/zipball/0ccbbe4175326c84558f0d20b7d2274119bc4e7a",
-                    "reference": "0ccbbe4175326c84558f0d20b7d2274119bc4e7a",
-                    "shasum": ""
-                },
-                "require": {
-                    "firebase/php-jwt": "^6.10.0",
-                    "smalot/pdfparser": "^2.0",
-                    "wordpress/abilities-api": "^0.4.0",
-                    "wordpress/mcp-adapter": "^0.5.0"
-                },
-                "require-dev": {
-                    "johnpbloch/wordpress": "@stable",
-                    "lucatume/wp-browser": "*",
-                    "newfold-labs/wp-php-standards": "^2.0",
-                    "phpunit/phpcov": "*",
-                    "wp-cli/i18n-command": "^2.7.0"
-                },
-                "time": "2026-09-21T14:32:40+00:00",
-                "type": "library",
-                "autoload": {
-                    "psr-4": {
-                        "BLU\\": "includes/"
-                    },
-                    "files": [
-                        "includes/functions.php",
-                        "bootstrap.php"
-                    ]
-                },
-                "scripts": {
-                    "fix": [
-                        "vendor/bin/phpcbf . --standard=phpcs.xml"
-                    ],
-                    "i18n": [
-                        "@i18n-pot",
-                        "@i18n-po",
-                        "@i18n-php",
-                        "@i18n-json"
-                    ],
-                    "i18n-ci-pre": [
-                        "@i18n-pot",
-                        "@i18n-po"
-                    ],
-                    "i18n-ci-post": [
-                        "@i18n-json",
-                        "@i18n-php"
-                    ],
-                    "i18n-json": [
-                        "rm -f languages/*.json && vendor/bin/wp i18n make-json ./languages --pretty-print"
-                    ],
-                    "i18n-php": [
-                        "vendor/bin/wp i18n make-php ./languages --pretty-print"
-                    ],
-                    "i18n-po": [
-                        "vendor/bin/wp i18n update-po ./languages/wp-module-mcp.pot ./languages"
-                    ],
-                    "i18n-pot": [
-                        "vendor/bin/wp i18n make-pot . ./languages/wp-module-mcp.pot --domain=wp-module-mcp --headers='{\"Report-Msgid-Bugs-To\":\"https://github.com/newfold-labs/wp-module-mcp/issues\",\"POT-Creation-Date\":\"2025-02-13T09:55:55+00:00\"}' --exclude=tests,vendor,wordpress,node_modules"
-                    ],
-                    "lint": [
-                        "vendor/bin/phpcs . --standard=phpcs.xml -s"
-                    ],
-                    "test": [
-                        "codecept run wpunit"
-                    ],
-                    "test-coverage": [
-                        "codecept run wpunit --coverage wpunit.cov && phpcov merge --php tests/_output/merged.cov --html tests/_output/html tests/_output && echo \"open tests/_output/html/index.html to view the report\""
-                    ]
-                },
-                "license": [
-                    "GPL-2.0-or-later"
-                ],
-                "authors": [
-                    {
-                        "name": "Micah Wood",
-                        "homepage": "https://wpscholar.com"
-                    }
-                ],
-                "description": "WordPress MCP module for Newfold Labs BLU"
-            },
-            {
-                "name": "newfold-labs/wp-module-mcp",
-                "version": "dev-fix/ability-gateway-error-status",
-                "version_normalized": "dev-fix/ability-gateway-error-status",
-                "source": {
-                    "type": "git",
-                    "url": "https://github.com/newfold-labs/wp-module-mcp.git",
-                    "reference": "8b3a0b05981ac59e51b93f81ed3ed03702ef524a"
-                },
-                "dist": {
-                    "type": "zip",
-                    "url": "https://api.github.com/repos/newfold-labs/wp-module-mcp/zipball/8b3a0b05981ac59e51b93f81ed3ed03702ef524a",
-                    "reference": "8b3a0b05981ac59e51b93f81ed3ed03702ef524a",
-                    "shasum": ""
-                },
-                "require": {
-                    "firebase/php-jwt": "^6.10.0",
-                    "smalot/pdfparser": "^2.0",
-                    "wordpress/abilities-api": "^0.4.0",
-                    "wordpress/mcp-adapter": "^0.5.0"
-                },
-                "require-dev": {
-                    "johnpbloch/wordpress": "@stable",
-                    "lucatume/wp-browser": "*",
-                    "newfold-labs/wp-php-standards": "^2.0",
-                    "phpunit/phpcov": "*",
-                    "wp-cli/i18n-command": "^2.7.0"
-                },
-                "time": "2026-09-22T10:17:06+00:00",
-                "type": "library",
-                "autoload": {
-                    "psr-4": {
-                        "BLU\\": "includes/"
-                    },
-                    "files": [
-                        "includes/functions.php",
-                        "bootstrap.php"
-                    ]
-                },
-                "scripts": {
-                    "fix": [
-                        "vendor/bin/phpcbf . --standard=phpcs.xml"
-                    ],
-                    "i18n": [
-                        "@i18n-pot",
-                        "@i18n-po",
-                        "@i18n-php",
-                        "@i18n-json"
-                    ],
-                    "i18n-ci-pre": [
-                        "@i18n-pot",
-                        "@i18n-po"
-                    ],
-                    "i18n-ci-post": [
-                        "@i18n-json",
-                        "@i18n-php"
-                    ],
-                    "i18n-json": [
-                        "rm -f languages/*.json && vendor/bin/wp i18n make-json ./languages --pretty-print"
-                    ],
-                    "i18n-php": [
-                        "vendor/bin/wp i18n make-php ./languages --pretty-print"
-                    ],
-                    "i18n-po": [
-                        "vendor/bin/wp i18n update-po ./languages/wp-module-mcp.pot ./languages"
-                    ],
-                    "i18n-pot": [
-                        "vendor/bin/wp i18n make-pot . ./languages/wp-module-mcp.pot --domain=wp-module-mcp --headers='{\"Report-Msgid-Bugs-To\":\"https://github.com/newfold-labs/wp-module-mcp/issues\",\"POT-Creation-Date\":\"2025-02-13T09:55:55+00:00\"}' --exclude=tests,vendor,wordpress,node_modules"
-                    ],
-                    "lint": [
-                        "vendor/bin/phpcs . --standard=phpcs.xml -s"
-                    ],
-                    "test": [
-                        "codecept run wpunit"
-                    ],
-                    "test-coverage": [
-                        "codecept run wpunit --coverage wpunit.cov && phpcov merge --php tests/_output/merged.cov --html tests/_output/html tests/_output && echo \"open tests/_output/html/index.html to view the report\""
-                    ]
-                },
-                "license": [
-                    "GPL-2.0-or-later"
-                ],
-                "authors": [
-                    {
-                        "name": "Micah Wood",
-                        "homepage": "https://wpscholar.com"
-                    }
-                ],
-                "description": "WordPress MCP module for Newfold Labs BLU"
-            },
-            {
-                "name": "newfold-labs/wp-module-mcp",
-                "version": "dev-fix/standardize-response",
-                "version_normalized": "dev-fix/standardize-response",
-                "source": {
-                    "type": "git",
-                    "url": "https://github.com/newfold-labs/wp-module-mcp.git",
-                    "reference": "1d4b78db12f16fe10308afcc7ffddbe12b0869fc"
-                },
-                "dist": {
-                    "type": "zip",
-                    "url": "https://api.github.com/repos/newfold-labs/wp-module-mcp/zipball/1d4b78db12f16fe10308afcc7ffddbe12b0869fc",
-                    "reference": "1d4b78db12f16fe10308afcc7ffddbe12b0869fc",
-                    "shasum": ""
-                },
-                "require": {
-                    "firebase/php-jwt": "^6.10.0",
-                    "wordpress/abilities-api": "^0.4.0",
-                    "wordpress/mcp-adapter": "^0.5.0"
-                },
-                "require-dev": {
-                    "johnpbloch/wordpress": "@stable",
-                    "lucatume/wp-browser": "*",
-                    "newfold-labs/wp-php-standards": "^1.2",
-                    "phpunit/phpcov": "*",
-                    "wp-cli/i18n-command": "^2.7.0"
-                },
-                "time": "2026-05-25T14:27:04+00:00",
+                "time": "2026-11-19T14:24:30+00:00",
                 "type": "library",
                 "autoload": {
                     "psr-4": {
@@ -1829,12 +1139,12 @@
                 "source": {
                     "type": "git",
                     "url": "https://github.com/newfold-labs/wp-module-mcp.git",
-                    "reference": "63902b2714121f0db3151ff3421b7cb9a135485d"
+                    "reference": "68045b154a9ec8498c84e27048c5af67ac1201a7"
                 },
                 "dist": {
                     "type": "zip",
-                    "url": "https://api.github.com/repos/newfold-labs/wp-module-mcp/zipball/63902b2714121f0db3151ff3421b7cb9a135485d",
-                    "reference": "63902b2714121f0db3151ff3421b7cb9a135485d",
+                    "url": "https://api.github.com/repos/newfold-labs/wp-module-mcp/zipball/68045b154a9ec8498c84e27048c5af67ac1201a7",
+                    "reference": "68045b154a9ec8498c84e27048c5af67ac1201a7",
                     "shasum": ""
                 },
                 "require": {
@@ -1850,7 +1160,7 @@
                     "phpunit/phpcov": "*",
                     "wp-cli/i18n-command": "^2.7.0"
                 },
-                "time": "2026-11-18T01:50:28+00:00",
+                "time": "2026-11-19T20:03:15+00:00",
                 "type": "library",
                 "autoload": {
                     "psr-4": {
@@ -2097,12 +1407,12 @@
                 "source": {
                     "type": "git",
                     "url": "https://github.com/newfold-labs/wp-module-mcp.git",
-                    "reference": "5e5ff4a352bb5949b42aea535cae79c747457338"
+                    "reference": "9102a609bea1e5b76218ea3950f4e7c390d276e7"
                 },
                 "dist": {
                     "type": "zip",
-                    "url": "https://api.github.com/repos/newfold-labs/wp-module-mcp/zipball/5e5ff4a352bb5949b42aea535cae79c747457338",
-                    "reference": "5e5ff4a352bb5949b42aea535cae79c747457338",
+                    "url": "https://api.github.com/repos/newfold-labs/wp-module-mcp/zipball/9102a609bea1e5b76218ea3950f4e7c390d276e7",
+                    "reference": "9102a609bea1e5b76218ea3950f4e7c390d276e7",
                     "shasum": ""
                 },
                 "require": {
@@ -2118,7 +1428,7 @@
                     "phpunit/phpcov": "*",
                     "wp-cli/i18n-command": "^2.7.0"
                 },
-                "time": "2026-11-18T16:08:34+00:00",
+                "time": "2026-11-27T15:36:52+00:00",
                 "default-branch": true,
                 "type": "library",
                 "autoload": {

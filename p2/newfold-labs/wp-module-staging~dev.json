@@ -8,12 +8,12 @@
                 "source": {
                     "type": "git",
                     "url": "https://github.com/newfold-labs/wp-module-staging.git",
-                    "reference": "c988ba5f259844e9857929b665faeeef3ff65d88"
+                    "reference": "56d6f693d3b134985e9099eb44be175e5844455b"
                 },
                 "dist": {
                     "type": "zip",
-                    "url": "https://api.github.com/repos/newfold-labs/wp-module-staging/zipball/c988ba5f259844e9857929b665faeeef3ff65d88",
-                    "reference": "c988ba5f259844e9857929b665faeeef3ff65d88",
+                    "url": "https://api.github.com/repos/newfold-labs/wp-module-staging/zipball/56d6f693d3b134985e9099eb44be175e5844455b",
+                    "reference": "56d6f693d3b134985e9099eb44be175e5844455b",
                     "shasum": ""
                 },
                 "require": {
@@ -28,7 +28,7 @@
                     "phpunit/phpcov": "*",
                     "wp-cli/i18n-command": "^2.7.0"
                 },
-                "time": "2026-11-16T11:41:43+00:00",
+                "time": "2026-11-30T15:00:45+00:00",
                 "type": "library",
                 "autoload": {
                     "psr-4": {
@@ -185,6 +185,100 @@
             },
             {
                 "name": "newfold-labs/wp-module-staging",
+                "version": "dev-bugfix/duplicate-fk-constraint-schema-import",
+                "version_normalized": "dev-bugfix/duplicate-fk-constraint-schema-import",
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/newfold-labs/wp-module-staging.git",
+                    "reference": "bda2df5bb62669cf6ac96b1eed24c8b327f83c19"
+                },
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/newfold-labs/wp-module-staging/zipball/bda2df5bb62669cf6ac96b1eed24c8b327f83c19",
+                    "reference": "bda2df5bb62669cf6ac96b1eed24c8b327f83c19",
+                    "shasum": ""
+                },
+                "require": {
+                    "newfold-labs/wp-module-context": "^1.0.3",
+                    "newfold-labs/wp-module-features": "^1.5.2"
+                },
+                "require-dev": {
+                    "johnpbloch/wordpress": "@stable",
+                    "lucatume/wp-browser": "*",
+                    "newfold-labs/wp-module-loader": "^1.1",
+                    "newfold-labs/wp-php-standards": "^2.0",
+                    "phpunit/phpcov": "*",
+                    "wp-cli/i18n-command": "^2.7.0"
+                },
+                "time": "2026-11-26T13:39:33+00:00",
+                "type": "library",
+                "autoload": {
+                    "psr-4": {
+                        "NewfoldLabs\\WP\\Module\\Staging\\": "includes"
+                    },
+                    "files": [
+                        "bootstrap.php"
+                    ]
+                },
+                "scripts": {
+                    "fix": [
+                        "vendor/bin/phpcbf . --standard=phpcs.xml"
+                    ],
+                    "lint": [
+                        "vendor/bin/phpcs . --standard=phpcs.xml -s"
+                    ],
+                    "i18n-pot": [
+                        "vendor/bin/wp i18n make-pot . ./languages/wp-module-staging.pot --headers='{\"Report-Msgid-Bugs-To\":\"https://github.com/newfold-labs/wp-module-staging/issues\",\"POT-Creation-Date\":\"2025-02-13T09:55:55+00:00\"}' --exclude=src,tests,wordpress"
+                    ],
+                    "i18n-po": [
+                        "vendor/bin/wp i18n update-po ./languages/wp-module-staging.pot ./languages"
+                    ],
+                    "i18n-php": [
+                        "vendor/bin/wp i18n make-php ./languages --pretty-print"
+                    ],
+                    "i18n-json": [
+                        "rm -f languages/*.json && vendor/bin/wp i18n make-json ./languages --pretty-print"
+                    ],
+                    "i18n": [
+                        "@i18n-pot",
+                        "@i18n-po",
+                        "@i18n-php",
+                        "@i18n-json"
+                    ],
+                    "i18n-ci-pre": [
+                        "@i18n-pot",
+                        "@i18n-po"
+                    ],
+                    "i18n-ci-post": [
+                        "@i18n-json",
+                        "@i18n-php"
+                    ],
+                    "test": [
+                        "codecept run wpunit"
+                    ],
+                    "test-coverage": [
+                        "codecept run wpunit --coverage wpunit.cov && phpcov merge --php tests/_output/merged.cov --html tests/_output/html tests/_output && echo \"open tests/_output/html/index.html to view the report\""
+                    ],
+                    "test:shell": [
+                        "for t in tests/bash/test-*.sh; do bash \"$t\" || exit 1; done"
+                    ],
+                    "test:php": [
+                        "for t in tests/php/test-*.php; do php \"$t\" || exit 1; done"
+                    ]
+                },
+                "license": [
+                    "GPL-2.0-or-later"
+                ],
+                "authors": [
+                    {
+                        "name": "Evan Mullins",
+                        "homepage": "https://evanmullins.com"
+                    }
+                ],
+                "description": "Newfold module for staging functionality in brand plugins"
+            },
+            {
+                "name": "newfold-labs/wp-module-staging",
                 "version": "dev-dependabot/npm_and_yarn/main/tailwindcss-4.3.5",
                 "version_normalized": "dev-dependabot/npm_and_yarn/main/tailwindcss-4.3.5",
                 "source": {
@@ -281,12 +375,12 @@
                 "source": {
                     "type": "git",
                     "url": "https://github.com/newfold-labs/wp-module-staging.git",
-                    "reference": "c988ba5f259844e9857929b665faeeef3ff65d88"
+                    "reference": "56d6f693d3b134985e9099eb44be175e5844455b"
                 },
                 "dist": {
                     "type": "zip",
-                    "url": "https://api.github.com/repos/newfold-labs/wp-module-staging/zipball/c988ba5f259844e9857929b665faeeef3ff65d88",
-                    "reference": "c988ba5f259844e9857929b665faeeef3ff65d88",
+                    "url": "https://api.github.com/repos/newfold-labs/wp-module-staging/zipball/56d6f693d3b134985e9099eb44be175e5844455b",
+                    "reference": "56d6f693d3b134985e9099eb44be175e5844455b",
                     "shasum": ""
                 },
                 "require": {
@@ -301,7 +395,7 @@
                     "phpunit/phpcov": "*",
                     "wp-cli/i18n-command": "^2.7.0"
                 },
-                "time": "2026-11-16T11:41:43+00:00",
+                "time": "2026-11-30T15:00:45+00:00",
                 "default-branch": true,
                 "type": "library",
                 "autoload": {

@@ -1,0 +1,57 @@
+{
+    "packages": {
+        "newfold-labs/wp-module-solution-licensing": [
+            {
+                "name": "newfold-labs/wp-module-solution-licensing",
+                "version": "1.0.0",
+                "version_normalized": "1.0.0.0",
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/newfold-labs/wp-module-solution-licensing.git",
+                    "reference": "2efbebebb47a76ef947f89b4d86c77060d2947cb"
+                },
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/newfold-labs/wp-module-solution-licensing/zipball/2efbebebb47a76ef947f89b4d86c77060d2947cb",
+                    "reference": "2efbebebb47a76ef947f89b4d86c77060d2947cb",
+                    "shasum": ""
+                },
+                "require": {
+                    "newfold-labs/wp-module-pls": "^1.1.4",
+                    "php": ">=8.0"
+                },
+                "require-dev": {
+                    "newfold-labs/wp-php-standards": "^2.0"
+                },
+                "time": "2026-11-18T08:30:16+00:00",
+                "bin": [
+                    "bin/strip-newfold-module-autoload.php",
+                    "bin/stub-newfold-module-bootstraps.php"
+                ],
+                "type": "library",
+                "autoload": {
+                    "psr-4": {
+                        "NewfoldLabs\\WP\\Module\\SolutionLicensing\\": "includes/"
+                    }
+                },
+                "scripts": {
+                    "lint": [
+                        "vendor/bin/phpcs . --standard=phpcs.xml -s"
+                    ],
+                    "fix": [
+                        "vendor/bin/phpcbf . --standard=phpcs.xml"
+                    ]
+                },
+                "license": [
+                    "GPL-3.0-or-later"
+                ],
+                "authors": [
+                    {
+                        "name": "Newfold Labs"
+                    }
+                ],
+                "description": "Standalone PLS licensing, provisioning, and vendor autoload hygiene for Newfold solution plugins without the brand plugin."
+            }
+        ]
+    }
+}

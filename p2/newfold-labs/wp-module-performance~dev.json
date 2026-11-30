@@ -106,109 +106,6 @@
             },
             {
                 "name": "newfold-labs/wp-module-performance",
-                "version": "dev-add/scoped-workflow-permissions",
-                "version_normalized": "dev-add/scoped-workflow-permissions",
-                "source": {
-                    "type": "git",
-                    "url": "https://github.com/newfold-labs/wp-module-performance.git",
-                    "reference": "75943aa1eefaf05e9ddebeb0ecf389ecd86a0207"
-                },
-                "dist": {
-                    "type": "zip",
-                    "url": "https://api.github.com/repos/newfold-labs/wp-module-performance/zipball/75943aa1eefaf05e9ddebeb0ecf389ecd86a0207",
-                    "reference": "75943aa1eefaf05e9ddebeb0ecf389ecd86a0207",
-                    "shasum": ""
-                },
-                "require": {
-                    "colinmollenhour/credis": "^1.14",
-                    "newfold-labs/wp-module-context": "^1.0",
-                    "newfold-labs/wp-module-data": "^2.9",
-                    "newfold-labs/wp-module-features": "^1.5",
-                    "newfold-labs/wp-module-htaccess": "^1.0",
-                    "newfold-labs/wp-module-installer": "^1.7",
-                    "predis/predis": "2.4.1",
-                    "wp-cli/wp-config-transformer": "^1.4",
-                    "wp-forge/collection": "^1.0",
-                    "wp-forge/wp-htaccess-manager": "^1.0",
-                    "wpscholar/url": "^1.2"
-                },
-                "require-dev": {
-                    "10up/wp_mock": "^0.5.0|^1.0.0",
-                    "johnpbloch/wordpress": "6.9.4",
-                    "lucatume/wp-browser": "*",
-                    "newfold-labs/wp-php-standards": "^1.2",
-                    "phpunit/phpcov": "*",
-                    "wp-cli/i18n-command": "^2.7",
-                    "wp-cli/wp-cli-bundle": "^2.8.1|^2.12"
-                },
-                "time": "2026-08-25T14:23:40+00:00",
-                "type": "library",
-                "autoload": {
-                    "psr-4": {
-                        "NewfoldLabs\\WP\\Module\\Performance\\": "includes"
-                    },
-                    "files": [
-                        "includes/PerformanceFeature.php",
-                        "includes/functions.php",
-                        "bootstrap.php"
-                    ]
-                },
-                "scripts": {
-                    "cs-fix": [
-                        "phpcbf --standard=phpcs.xml ."
-                    ],
-                    "cs-lint": [
-                        "phpcs --standard=phpcs.xml -s ."
-                    ],
-                    "i18n": [
-                        "@i18n-pot",
-                        "@i18n-po",
-                        "@i18n-json",
-                        "@i18n-php"
-                    ],
-                    "i18n-ci-pre": [
-                        "@i18n-pot",
-                        "@i18n-po"
-                    ],
-                    "i18n-ci-post": [
-                        "@i18n-json",
-                        "@i18n-php"
-                    ],
-                    "i18n-json": [
-                        "rm -f languages/*.json && vendor/bin/wp i18n make-json ./languages --pretty-print"
-                    ],
-                    "i18n-php": [
-                        "vendor/bin/wp --allow-root i18n make-php ./languages --pretty-print"
-                    ],
-                    "i18n-po": [
-                        "vendor/bin/wp i18n update-po ./languages/wp-module-performance.pot ./languages"
-                    ],
-                    "i18n-pot": [
-                        "vendor/bin/wp i18n make-pot . ./languages/wp-module-performance.pot --domain=wp-module-performance --headers='{\"Report-Msgid-Bugs-To\":\"https://github.com/newfold-labs/wp-module-performance/issues\",\"POT-Creation-Date\":null}' --exclude=src,tests,assets,wordpress --include=includes/*,build/*.min.js"
-                    ],
-                    "test": [
-                        "phpunit --bootstrap tests/phpunit/bootstrap.php",
-                        "codecept run wpunit"
-                    ],
-                    "test-coverage": [
-                        "codecept run wpunit --coverage wpunit.cov",
-                        "phpcov merge --php tests/_output/merged.cov --html tests/_output/html tests/_output;",
-                        "echo \"open tests/_output/html/index.html\" to view the report"
-                    ]
-                },
-                "license": [
-                    "GPL-2.0-or-later"
-                ],
-                "authors": [
-                    {
-                        "name": "Micah Wood",
-                        "homepage": "https://wpscholar.com"
-                    }
-                ],
-                "description": "A module for managing caching functionality."
-            },
-            {
-                "name": "newfold-labs/wp-module-performance",
                 "version": "dev-auto-translate/main",
                 "version_normalized": "dev-auto-translate/main",
                 "source": {
@@ -397,223 +294,17 @@
             },
             {
                 "name": "newfold-labs/wp-module-performance",
-                "version": "dev-dependabot/composer/main/predis/predis-3.6.1",
-                "version_normalized": "dev-dependabot/composer/main/predis/predis-3.6.1",
-                "source": {
-                    "type": "git",
-                    "url": "https://github.com/newfold-labs/wp-module-performance.git",
-                    "reference": "53bdbefc2a40e3bcce978c5fd4065efe9a0d6fa0"
-                },
-                "dist": {
-                    "type": "zip",
-                    "url": "https://api.github.com/repos/newfold-labs/wp-module-performance/zipball/53bdbefc2a40e3bcce978c5fd4065efe9a0d6fa0",
-                    "reference": "53bdbefc2a40e3bcce978c5fd4065efe9a0d6fa0",
-                    "shasum": ""
-                },
-                "require": {
-                    "colinmollenhour/credis": "^1.14",
-                    "newfold-labs/wp-module-context": "^1.0",
-                    "newfold-labs/wp-module-data": "^2.9",
-                    "newfold-labs/wp-module-features": "^1.5",
-                    "newfold-labs/wp-module-htaccess": "^1.0",
-                    "newfold-labs/wp-module-installer": "^1.7",
-                    "predis/predis": "3.6.1",
-                    "wp-cli/wp-config-transformer": "^1.4",
-                    "wp-forge/collection": "^1.0",
-                    "wp-forge/wp-htaccess-manager": "^1.0",
-                    "wpscholar/url": "^1.2"
-                },
-                "require-dev": {
-                    "10up/wp_mock": "^0.5.0|^1.0.0",
-                    "johnpbloch/wordpress": "6.9.4",
-                    "lucatume/wp-browser": "*",
-                    "newfold-labs/wp-php-standards": "^2.0",
-                    "phpunit/phpcov": "*",
-                    "wp-cli/i18n-command": "^2.7",
-                    "wp-cli/wp-cli-bundle": "^2.8.1|^2.12"
-                },
-                "time": "2026-09-28T18:42:29+00:00",
-                "type": "library",
-                "autoload": {
-                    "psr-4": {
-                        "NewfoldLabs\\WP\\Module\\Performance\\": "includes"
-                    },
-                    "files": [
-                        "includes/PerformanceFeature.php",
-                        "includes/functions.php",
-                        "bootstrap.php"
-                    ]
-                },
-                "scripts": {
-                    "cs-fix": [
-                        "phpcbf --standard=phpcs.xml ."
-                    ],
-                    "cs-lint": [
-                        "phpcs --standard=phpcs.xml -s ."
-                    ],
-                    "i18n": [
-                        "@i18n-pot",
-                        "@i18n-po",
-                        "@i18n-json",
-                        "@i18n-php"
-                    ],
-                    "i18n-ci-pre": [
-                        "@i18n-pot",
-                        "@i18n-po"
-                    ],
-                    "i18n-ci-post": [
-                        "@i18n-json",
-                        "@i18n-php"
-                    ],
-                    "i18n-json": [
-                        "rm -f languages/*.json && vendor/bin/wp i18n make-json ./languages --pretty-print"
-                    ],
-                    "i18n-php": [
-                        "vendor/bin/wp --allow-root i18n make-php ./languages --pretty-print"
-                    ],
-                    "i18n-po": [
-                        "vendor/bin/wp i18n update-po ./languages/wp-module-performance.pot ./languages"
-                    ],
-                    "i18n-pot": [
-                        "vendor/bin/wp i18n make-pot . ./languages/wp-module-performance.pot --domain=wp-module-performance --headers='{\"Report-Msgid-Bugs-To\":\"https://github.com/newfold-labs/wp-module-performance/issues\",\"POT-Creation-Date\":null}' --exclude=src,tests,assets,wordpress --include=includes/*,build/*.min.js"
-                    ],
-                    "test": [
-                        "phpunit --bootstrap tests/phpunit/bootstrap.php",
-                        "codecept run wpunit"
-                    ],
-                    "test-coverage": [
-                        "codecept run wpunit --coverage wpunit.cov",
-                        "phpcov merge --php tests/_output/merged.cov --html tests/_output/html tests/_output;",
-                        "echo \"open tests/_output/html/index.html\" to view the report"
-                    ]
-                },
-                "license": [
-                    "GPL-2.0-or-later"
-                ],
-                "authors": [
-                    {
-                        "name": "Micah Wood",
-                        "homepage": "https://wpscholar.com"
-                    }
-                ],
-                "description": "A module for managing caching functionality."
-            },
-            {
-                "name": "newfold-labs/wp-module-performance",
-                "version": "dev-dependabot/composer/main/predis/predis-3.7.1",
-                "version_normalized": "dev-dependabot/composer/main/predis/predis-3.7.1",
-                "source": {
-                    "type": "git",
-                    "url": "https://github.com/newfold-labs/wp-module-performance.git",
-                    "reference": "45e0264be313d04a21d33d99e7a66982a1c4fd21"
-                },
-                "dist": {
-                    "type": "zip",
-                    "url": "https://api.github.com/repos/newfold-labs/wp-module-performance/zipball/45e0264be313d04a21d33d99e7a66982a1c4fd21",
-                    "reference": "45e0264be313d04a21d33d99e7a66982a1c4fd21",
-                    "shasum": ""
-                },
-                "require": {
-                    "colinmollenhour/credis": "^1.14",
-                    "newfold-labs/wp-module-context": "^1.0",
-                    "newfold-labs/wp-module-data": "^2.9",
-                    "newfold-labs/wp-module-features": "^1.5",
-                    "newfold-labs/wp-module-htaccess": "^1.0",
-                    "newfold-labs/wp-module-installer": "^1.7",
-                    "predis/predis": "3.7.1",
-                    "wp-cli/wp-config-transformer": "^1.4",
-                    "wp-forge/collection": "^1.0",
-                    "wp-forge/wp-htaccess-manager": "^1.0",
-                    "wpscholar/url": "^1.2"
-                },
-                "require-dev": {
-                    "10up/wp_mock": "^0.5.0|^1.0.0",
-                    "johnpbloch/wordpress": "6.9.4",
-                    "lucatume/wp-browser": "*",
-                    "newfold-labs/wp-php-standards": "^2.0",
-                    "phpunit/phpcov": "*",
-                    "wp-cli/i18n-command": "^2.7",
-                    "wp-cli/wp-cli-bundle": "^2.8.1|^2.12"
-                },
-                "time": "2026-11-11T14:48:43+00:00",
-                "type": "library",
-                "autoload": {
-                    "psr-4": {
-                        "NewfoldLabs\\WP\\Module\\Performance\\": "includes"
-                    },
-                    "files": [
-                        "includes/PerformanceFeature.php",
-                        "includes/functions.php",
-                        "bootstrap.php"
-                    ]
-                },
-                "scripts": {
-                    "cs-fix": [
-                        "phpcbf --standard=phpcs.xml ."
-                    ],
-                    "cs-lint": [
-                        "phpcs --standard=phpcs.xml -s ."
-                    ],
-                    "i18n": [
-                        "@i18n-pot",
-                        "@i18n-po",
-                        "@i18n-json",
-                        "@i18n-php"
-                    ],
-                    "i18n-ci-pre": [
-                        "@i18n-pot",
-                        "@i18n-po"
-                    ],
-                    "i18n-ci-post": [
-                        "@i18n-json",
-                        "@i18n-php"
-                    ],
-                    "i18n-json": [
-                        "rm -f languages/*.json && vendor/bin/wp i18n make-json ./languages --pretty-print"
-                    ],
-                    "i18n-php": [
-                        "vendor/bin/wp --allow-root i18n make-php ./languages --pretty-print"
-                    ],
-                    "i18n-po": [
-                        "vendor/bin/wp i18n update-po ./languages/wp-module-performance.pot ./languages"
-                    ],
-                    "i18n-pot": [
-                        "vendor/bin/wp i18n make-pot . ./languages/wp-module-performance.pot --domain=wp-module-performance --headers='{\"Report-Msgid-Bugs-To\":\"https://github.com/newfold-labs/wp-module-performance/issues\",\"POT-Creation-Date\":null}' --exclude=src,tests,assets,wordpress --include=includes/*,build/*.min.js"
-                    ],
-                    "test": [
-                        "phpunit --bootstrap tests/phpunit/bootstrap.php",
-                        "codecept run wpunit"
-                    ],
-                    "test-coverage": [
-                        "codecept run wpunit --coverage wpunit.cov",
-                        "phpcov merge --php tests/_output/merged.cov --html tests/_output/html tests/_output;",
-                        "echo \"open tests/_output/html/index.html\" to view the report"
-                    ]
-                },
-                "license": [
-                    "GPL-2.0-or-later"
-                ],
-                "authors": [
-                    {
-                        "name": "Micah Wood",
-                        "homepage": "https://wpscholar.com"
-                    }
-                ],
-                "description": "A module for managing caching functionality."
-            },
-            {
-                "name": "newfold-labs/wp-module-performance",
                 "version": "dev-gh-pages",
                 "version_normalized": "dev-gh-pages",
                 "source": {
                     "type": "git",
                     "url": "https://github.com/newfold-labs/wp-module-performance.git",
-                    "reference": "3bf613a11a8a88328923dbe4c0e842731aca65f2"
+                    "reference": "2146c929ad68d6acbf563b1903f269ae36bb1a5c"
                 },
                 "dist": {
                     "type": "zip",
-                    "url": "https://api.github.com/repos/newfold-labs/wp-module-performance/zipball/3bf613a11a8a88328923dbe4c0e842731aca65f2",
-                    "reference": "3bf613a11a8a88328923dbe4c0e842731aca65f2",
+                    "url": "https://api.github.com/repos/newfold-labs/wp-module-performance/zipball/2146c929ad68d6acbf563b1903f269ae36bb1a5c",
+                    "reference": "2146c929ad68d6acbf563b1903f269ae36bb1a5c",
                     "shasum": ""
                 },
                 "require": {
@@ -630,7 +321,7 @@
                     "wp-cli/i18n-command": "^2.6",
                     "wp-cli/wp-cli-bundle": "^2.12"
                 },
-                "time": "2026-11-11T14:50:53+00:00",
+                "time": "2026-11-30T00:38:34+00:00",
                 "type": "library",
                 "autoload": {
                     "psr-4": {
@@ -778,12 +469,12 @@
                 "source": {
                     "type": "git",
                     "url": "https://github.com/newfold-labs/wp-module-performance.git",
-                    "reference": "7407d6f5fa303221d60f04207964b15e4ad93c1f"
+                    "reference": "04d16460a3f085d843b74c64f985c22724d9a9de"
                 },
                 "dist": {
                     "type": "zip",
-                    "url": "https://api.github.com/repos/newfold-labs/wp-module-performance/zipball/7407d6f5fa303221d60f04207964b15e4ad93c1f",
-                    "reference": "7407d6f5fa303221d60f04207964b15e4ad93c1f",
+                    "url": "https://api.github.com/repos/newfold-labs/wp-module-performance/zipball/04d16460a3f085d843b74c64f985c22724d9a9de",
+                    "reference": "04d16460a3f085d843b74c64f985c22724d9a9de",
                     "shasum": ""
                 },
                 "require": {
@@ -793,7 +484,7 @@
                     "newfold-labs/wp-module-features": "^1.5",
                     "newfold-labs/wp-module-htaccess": "^1.0",
                     "newfold-labs/wp-module-installer": "^1.7",
-                    "predis/predis": "2.4.1",
+                    "predis/predis": "3.8.0",
                     "wp-cli/wp-config-transformer": "^1.4",
                     "wp-forge/collection": "^1.0",
                     "wp-forge/wp-htaccess-manager": "^1.0",
@@ -808,7 +499,7 @@
                     "wp-cli/i18n-command": "^2.7",
                     "wp-cli/wp-cli-bundle": "^2.8.1|^2.12"
                 },
-                "time": "2026-11-11T14:46:31+00:00",
+                "time": "2026-11-30T06:20:57+00:00",
                 "default-branch": true,
                 "type": "library",
                 "autoload": {
